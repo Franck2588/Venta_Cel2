@@ -1,0 +1,433 @@
+/* ========================================
+   VARIABLES Y CONFIGURACIÓN GENERAL
+   ======================================== */
+:root {
+    --primary-color: #2563eb;
+    --secondary-color: #7c3aed;
+    --success-color: #10b981;
+    --danger-color: #ef4444;
+    --warning-color: #f59e0b;
+    --dark-color: #1f2937;
+    --light-color: #f3f4f6;
+    --border-radius: 12px;
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.15);
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #777777 0%, #000000 100%);
+    min-height: 100vh;
+    color: var(--dark-color);
+}
+
+.container {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-lg);
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+/* ========================================
+   HEADER / ENCABEZADO
+   ======================================== */
+header {
+    background: linear-gradient(135deg, #777777 0%, #000000 100%);
+    color: rgb(255, 255, 255);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-lg);
+    padding: 40px 20px !important;
+    margin-bottom: 30px !important;
+}
+
+header h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-bottom: 10px;
+}
+
+header h4 {
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+/* ========================================
+   BOTONES
+   ======================================== */
+.btn {
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: var(--transition);
+    border: none;
+    box-shadow: var(--shadow-sm);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #5568d3 0%, #66428a 100%);
+}
+
+.btn-success {
+    background: var(--success-color);
+}
+
+.btn-success:hover {
+    background: #059669;
+}
+
+.btn-danger {
+    background: var(--danger-color);
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+}
+
+.btn-outline-primary {
+    border: 2px solid #667eea;
+    color: #667eea;
+    background: white;
+}
+
+.btn-outline-primary:hover {
+    background: #667eea;
+    color: white;
+}
+
+.btn-outline-danger {
+    border: 2px solid var(--danger-color);
+    color: var(--danger-color);
+}
+
+.btn-outline-danger:hover {
+    background: var(--danger-color);
+    color: white;
+}
+
+.btn-outline-secondary {
+    border: 2px solid #6b7280;
+    color: #6b7280;
+}
+
+.btn-outline-secondary:hover {
+    background: #6b7280;
+    color: white;
+}
+
+/* ========================================
+   CARDS / TARJETAS DE PRODUCTOS
+   ======================================== */
+.card {
+    border: none;
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    transition: var(--transition);
+    box-shadow: var(--shadow-md);
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-img-top {
+    transition: var(--transition);
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-title {
+    color: var(--dark-color);
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+}
+
+.card-text {
+    line-height: 1.6;
+}
+
+.card-footer {
+    background: var(--light-color);
+    border-top: 1px solid #e5e7eb;
+    padding: 15px;
+}
+
+/* ========================================
+   BADGES / ETIQUETAS
+   ======================================== */
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.bg-success {
+    background: var(--success-color) !important;
+}
+
+.bg-danger {
+    background: var(--danger-color) !important;
+}
+
+.bg-warning {
+    background: var(--warning-color) !important;
+}
+
+.bg-info {
+    background: #06b6d4 !important;
+}
+
+/* ========================================
+   FORMULARIOS
+   ======================================== */
+.form-label {
+    font-weight: 600;
+    color: var(--dark-color);
+    margin-bottom: 8px;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #e5e7eb;
+    padding: 12px 15px;
+    transition: var(--transition);
+}
+
+.form-control:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-check-input {
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 2px solid #d1d5db;
+    cursor: pointer;
+}
+
+.form-check-input:checked {
+    background-color: #667eea;
+    border-color: #667eea;
+}
+
+.form-check-label {
+    margin-left: 8px;
+    cursor: pointer;
+}
+
+/* ========================================
+   ALERTS / ALERTAS
+   ======================================== */
+.alert {
+    border-radius: var(--border-radius);
+    border: none;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow-sm);
+}
+
+.alert-success {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.alert-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.alert-warning {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.alert-info {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.alert-heading {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+/* ========================================
+   LISTAS
+   ======================================== */
+.list-unstyled {
+    margin-top: 10px;
+}
+
+.list-unstyled li {
+    padding: 5px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.list-unstyled li:last-child {
+    border-bottom: none;
+}
+
+/* ========================================
+   IMÁGENES
+   ======================================== */
+.img-thumbnail {
+    border-radius: var(--border-radius);
+    border: 2px solid #e5e7eb;
+    padding: 5px;
+}
+
+/* ========================================
+   UTILIDADES
+   ======================================== */
+.text-right {
+    text-align: right;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid #e5e7eb;
+    margin: 20px 0;
+}
+
+.bg-secondary {
+    background: #6b7280 !important;
+}
+
+.text-muted {
+    color: #6b7280 !important;
+}
+
+.text-success {
+    color: var(--success-color) !important;
+}
+
+.small {
+    font-size: 0.9rem;
+}
+
+/* ========================================
+   ANIMACIONES
+   ======================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    
+    .card-footer .btn {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+        margin: 2px;
+    }
+    
+    .col-md-4 {
+        margin-bottom: 20px;
+    }
+}
+
+/* ========================================
+   MEJORAS ADICIONALES
+   ======================================== */
+.card-footer .btn-sm {
+    margin: 2px;
+    white-space: nowrap;
+}
+
+/* Mejorar el espaciado entre cards */
+.row > [class*='col-'] {
+    margin-bottom: 20px;
+}
+
+/* Efecto hover en imágenes sin imagen */
+.bg-secondary.text-white {
+    transition: var(--transition);
+}
+
+.card:hover .bg-secondary.text-white {
+    background: #4b5563 !important;
+}
+
+/* Precio destacado */
+.fs-5 {
+    font-size: 1.5rem !important;
+    font-weight: 700;
+}
+
+/* Mejorar tablas si las usas */
+table {
+    border-radius: var(--border-radius);
+    overflow: hidden;
+}
+
+/* Input file mejorado */
+input[type="file"] {
+    cursor: pointer;
+}
+
+input[type="file"]::-webkit-file-upload-button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 10px;
+    transition: var(--transition);
+}
+
+input[type="file"]::-webkit-file-upload-button:hover {
+    background: #5568d3;
+}
